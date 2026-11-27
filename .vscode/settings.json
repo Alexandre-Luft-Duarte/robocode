@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": ["bots/Sentinela", "arena"],
+  "java.project.referencedLibraries": [
+    "bots/lib/**/*.jar",
+    "tools/robocode-tankroyale-runner-1.4.0.jar"
+  ]
+}

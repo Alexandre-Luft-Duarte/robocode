@@ -1,0 +1,7 @@
+# Ferramentas baixadas pelo scripts/setup (simulador, servidor, bots de exemplo)
+tools/
+# Saida de compilacao
+build/
+*.class
+# Gravacoes de batalha
+*.battle.gz
