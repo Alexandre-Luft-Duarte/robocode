@@ -1,0 +1,1 @@
+{ "name": "Enxame", "version": "1.0", "authors": ["benchmark"], "description": "Oponente de referencia forte", "platform": "JVM", "programmingLang": "Java", "gameTypes": ["classic", "melee", "1v1"] }

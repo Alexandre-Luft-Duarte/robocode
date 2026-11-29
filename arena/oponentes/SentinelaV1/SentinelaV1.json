@@ -1,0 +1,16 @@
+{
+  "name": "SentinelaV1",
+  "version": "1.0",
+  "authors": [
+    "Alexandre Luft Duarte"
+  ],
+  "description": "Maquina de estados (duelo/melee), radar lock, wave surfing e mira com selecao online entre armas virtuais (head-on, linear, circular, GuessFactor).",
+  "homepage": "https://github.com/Alexandre-Luft-Duarte/robocode",
+  "countryCodes": [
+    "br"
+  ],
+  "platform": "JVM",
+  "programmingLang": "Java 11",
+  "gameTypes": ["classic", "melee", "1v1"],
+  "license": "MIT"
+}

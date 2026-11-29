@@ -1,0 +1,1 @@
+{ "name": "Ondulante", "version": "1.0", "authors": ["benchmark"], "description": "Benchmark forte: wave surfing + GuessFactor multi-segmentado", "platform": "JVM", "programmingLang": "Java", "gameTypes": ["classic", "melee", "1v1"] }

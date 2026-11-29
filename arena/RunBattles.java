@@ -27,6 +27,7 @@ public class RunBattles {
         try (BattleRunner runner = BattleRunner.create(b -> {
             b.embeddedServer();
             b.suppressServerOutput();
+            b.botConnectTimeout(java.time.Duration.ofSeconds(180)); // o bot compila do fonte ao subir
         })) {
             if (!mode.equals("melee")) {
                 System.out.printf("%n=== DUELOS 1x1 (%d rounds cada) ===%n", rounds);

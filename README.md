@@ -5,7 +5,8 @@ Trabalho final da disciplina de Inteligência Artificial: um tanque autônomo pa
 
 - Código do bot: [bots/Sentinela/Sentinela.java](bots/Sentinela/Sentinela.java)
 - Relatório técnico: [docs/RELATORIO.md](docs/RELATORIO.md)
-- Banco de testes automatizado: [arena/RunBattles.java](arena/RunBattles.java)
+- Banco de testes automatizado: [arena/RunBattles.java](arena/RunBattles.java) (bots de exemplo)
+  e [arena/Torneio.java](arena/Torneio.java) (oponentes fortes em [arena/oponentes/](arena/oponentes/))
 
 ## Estrutura
 
@@ -13,7 +14,8 @@ Trabalho final da disciplina de Inteligência Artificial: um tanque autônomo pa
 bots/
   Sentinela/        código-fonte (.java) e descrição do bot (.json)
   lib/              Bot API do Tank Royale (robocode-tankroyale-bot-api-1.4.0.jar)
-arena/              programa que roda batalhas sem interface e imprime a pontuação
+arena/              programas que rodam batalhas sem interface e imprimem a pontuação
+  oponentes/        oponentes de referência fortes (inclui SentinelaV1, a versão anterior)
 scripts/            setup (baixa o simulador), build (gera o .jar), battle (testes), gui
 docs/               relatório técnico
 ```
@@ -31,6 +33,10 @@ sh scripts/build.sh
 
 # 3. Rodar batalhas automáticas (20 rounds, duelos e melee)
 sh scripts/battle.sh 20 all
+
+# 3b. Torneio contra os oponentes fortes (duelo contra cada um, ou melee com todos)
+java -cp tools/robocode-tankroyale-runner-1.4.0.jar arena/Torneio.java duel 20 7654     bots/Sentinela arena/oponentes/Ondulante arena/oponentes/SentinelaV1
+ARENA=melee java -cp tools/robocode-tankroyale-runner-1.4.0.jar arena/Torneio.java melee 20 7654     bots/Sentinela arena/oponentes/Enxame arena/oponentes/Enxame arena/oponentes/Padrao
 
 # 4. Assistir na interface gráfica
 sh scripts/gui.sh

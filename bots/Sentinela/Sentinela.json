@@ -1,10 +1,10 @@
 {
   "name": "Sentinela",
-  "version": "1.0",
+  "version": "2.0",
   "authors": [
     "Alexandre Luft Duarte"
   ],
-  "description": "Maquina de estados (duelo/melee), radar lock, wave surfing e mira com selecao online entre armas virtuais (head-on, linear, circular, GuessFactor).",
+  "description": "Maquina de estados (duelo/melee), radar lock, wave surfing com previsao fisica e mira com selecao online entre 6 armas virtuais (head-on, linear, circular, GuessFactor, KNN e anti-surfer).",
   "homepage": "https://github.com/Alexandre-Luft-Duarte/robocode",
   "countryCodes": [
     "br"
