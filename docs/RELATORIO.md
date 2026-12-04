@@ -2,7 +2,7 @@
 
 **Disciplina:** Inteligência Artificial, trabalho final (competição Robocode)
 **Plataforma:** Robocode Tank Royale 1.4.0, Java (compatível com Java 11+)
-**Equipe:** [nomes dos integrantes]
+**Equipe:** Alexandre Luft Duarte
 
 ## 1. Objetivo e hipóteses
 
@@ -173,6 +173,12 @@ A cada 25 ticks, ou ao chegar ao destino, o bot sorteia 36 pontos ao seu redor e
 - **A posição anterior**, para o bot não ficar parado no mesmo lugar.
 - **O centro da arena**, porque é o ponto mais exposto no melee.
 
+Esse risco é o mesmo campo de forças do **anti-gravidade**: cada inimigo repele com intensidade
+energia / distância², e paredes e centro também repelem. A diferença é que, em vez de somar os
+vetores de força e seguir a resultante, o bot avalia o campo em pontos candidatos e escolhe o de
+menor "potencial". Isso evita mínimos locais e oscilações perto das paredes, um problema comum do
+anti-gravidade clássico.
+
 O destino atual só é trocado se um ponto novo for pelo menos 10% menos arriscado. O alvo é o
 inimigo de menor custo distância × (0,6 + energia/100), com 20% de vantagem para o alvo atual
 para evitar trocas constantes.
@@ -211,6 +217,16 @@ programa [arena/Torneio.java](../arena/Torneio.java):
 java -cp tools/robocode-tankroyale-runner-1.4.0.jar arena/Torneio.java duel 20 7654 \
     bots/Sentinela arena/oponentes/SentinelaV1 arena/oponentes/Ondulante ...
 ```
+
+### 3.1 Entrega
+
+O comando `sh scripts/package.sh` gera a pasta `entrega/`:
+
+- `entrega/Sentinela/`: o bot compilado (`Sentinela.jar` com a Bot API embutida), o
+  `Sentinela.json` e os scripts `Sentinela.cmd` e `Sentinela.sh`. Basta copiar a pasta para um
+  diretório de bots do Tank Royale, porque ela não depende de nenhuma outra;
+- `entrega/codigo-fonte/`: o repositório completo;
+- `entrega/Sentinela-entrega.zip`: tudo junto, com este relatório.
 
 ## 4. Resultados
 

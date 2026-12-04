@@ -40,6 +40,9 @@ ARENA=melee java -cp tools/robocode-tankroyale-runner-1.4.0.jar arena/Torneio.ja
 
 # 4. Assistir na interface gráfica
 sh scripts/gui.sh
+
+# 5. Montar a entrega: entrega/Sentinela/ (bot pronto, roda sozinho) e entrega/Sentinela-entrega.zip
+sh scripts/package.sh
 ```
 
 Na interface gráfica: **Config → Bot Root Directories**, adicione a pasta `bots/` deste
